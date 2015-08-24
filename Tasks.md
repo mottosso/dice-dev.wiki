@@ -1,8 +1,8 @@
 **Building**
 
-- Automatic builds for Linux
+- Automatic builds for Linux (Travis)
 - Build on Windows and OSX
-- Automatic builds on all platforms
+- Automatic builds on all platforms (VPN and Docker)
 
 **Writing**
 
