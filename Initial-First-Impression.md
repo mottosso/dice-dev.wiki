@@ -1,5 +1,3 @@
-### First Impressions
-
 From just booting up the interface for the first time, without goal and not knowing what to expect apart from the [DICE video](https://www.youtube.com/watch?v=G3xrIksSYNY).
 
 1. When launching the app, the output in the console is a little scary, primarily the warnings from QFont. `
