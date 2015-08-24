@@ -1,0 +1,2 @@
+1. Use of namespaces
+  - Functions, classes and modules are imported directly, as opposed to leaving their namespace intact. It makes it more difficult to trace from where a particular command is coming from, especially as there are so many of them imported into the global scope. I would suggest importing the modules, and calling functions and classes via it's namespace.
