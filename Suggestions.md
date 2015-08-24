@@ -1,2 +1,3 @@
-1. Use of namespaces
-  - Functions, classes and modules are imported directly, as opposed to leaving their namespace intact. It makes it more difficult to trace from where a particular command is coming from, especially as there are so many of them imported into the global scope. I would suggest importing the modules, and calling functions and classes via it's namespace.
+1. **Use of namespaces**  Functions, classes and modules are imported directly, as opposed to leaving their namespace intact. It makes it more difficult to trace from where a particular command is coming from, especially as there are so many of them imported into the global scope. I would suggest importing the modules, and calling functions and classes via it's namespace.
+2. **Docstrings** Even if they aren't permanent, one docstring is better than no docstring.
+3. **Project hierarchy description** A simple one-line description of each directory/subdirectory along with the main files goes a long way in eliminating what should be looked at, and what remains mostly static throughout development.
