@@ -5,6 +5,7 @@ DICE
 - [[Home]]
 - [[Building]]
 - [[Tasks]]
+- [[Suggestions]]
 
 **First impressions**
 
