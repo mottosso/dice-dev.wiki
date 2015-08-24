@@ -8,6 +8,7 @@ $ sudo apt-get install -y git libssl-dev openssl libxt-dev cmake liblapack3 libg
 $ git clone https://github.com/diceproject/dice-dev.git dice && cd dice
 $ mkdir thirdparty/Qt
 $ cp -r ~/Qt/5.4/gcc_64/* thirdparty/Qt/
+$ # unfinished
 ```
 
 ### Notes
