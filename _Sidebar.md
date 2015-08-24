@@ -14,3 +14,8 @@ DICE
 **Code Review**
 
 - [[Suggestions]]
+
+**Alternatives**
+
+- [Taverna](http://www.taverna.org.uk/)
+- [Modefrontier](http://www.esteco.com/modefrontier)
